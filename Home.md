@@ -4,7 +4,7 @@ IndieWeb Search is a search engine for websites that adhere to IndieWeb principl
 
 IndieWeb Search is maintained as a community resource. Anyone is free to contribute to the search engine.
 
-See the [Contributing](CONTRIBUTING.md) file to learn more about how to contribute to this project.
+See the [Contributing](https://github.com/capjamesg/indieweb-search/blob/main/CONTRIBUTING.md) file to learn more about how to contribute to this project.
 
 This wiki contains information about the project, how it works, and how to use the search APIs provided by IndieWeb Search.
 
