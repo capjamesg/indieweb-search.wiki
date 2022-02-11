@@ -9,3 +9,5 @@ See the [Contributing](CONTRIBUTING.md) file to learn more about how to contribu
 This wiki contains information about the project, how it works, and how to use the search APIs provided by IndieWeb Search.
 
 The search engine is live at [indieweb-search.jamesg.blog](https://indieweb-search.jamesg.blog).
+
+![IndieWeb search engine home page](screenshot.png)
